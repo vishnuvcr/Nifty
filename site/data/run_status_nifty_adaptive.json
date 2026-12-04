@@ -1,11 +1,11 @@
 {
   "workflow": "Adaptive Paper Signal Producer v1",
-  "workflow_run_id": "47027465157",
-  "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/47027465157",
+  "workflow_run_id": "47270248611",
+  "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/47270248611",
   "trigger": "schedule",
   "scheduled_time_ist": "09:30 IST",
-  "finished_at_ist": "2026-12-03T08:55:29+05:30",
-  "status": "success",
+  "finished_at_ist": "2026-12-04T10:27:43+05:30",
+  "status": "failure",
   "scope": ["NIFTY ADAPTIVE"],
   "note": "Standalone Adaptive producer audit record. Pages deployment is centralized."
 }
