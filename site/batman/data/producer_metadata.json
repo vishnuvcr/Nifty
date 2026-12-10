@@ -1,8 +1,8 @@
 {
-  "run_timestamp_ist": "2026-12-09T23:06:07.856947+05:30",
+  "run_timestamp_ist": "2026-12-11T00:40:41.178204+05:30",
   "entry_time_ist": "09:30",
   "entry_timestamp_ist": "",
-  "model_data_cutoff": "2026-12-08",
+  "model_data_cutoff": "2026-12-09",
   "quote_retrieved_at_ist": "",
   "nse_option_chain_endpoint": "",
   "capital": 100000.0,
