@@ -1,14 +1,14 @@
 {
   "producer": "Adaptive Paper Signal Producer v1",
-  "run_timestamp_ist": "2026-12-11T00:43:00.692921+05:30",
-  "decision_date": "2026-12-11",
-  "model_data_cutoff": "2026-12-09",
-  "spot": 25963.349609375,
+  "run_timestamp_ist": "2026-12-12T01:54:56.507723+05:30",
+  "decision_date": "2026-12-12",
+  "model_data_cutoff": "2026-12-10",
+  "spot": 25719.44921875,
   "spot_source": "NIFTY prior completed session close",
   "vol_regime": "high",
-  "rv20": 0.15663917059319726,
-  "rv20_rank": 0.7698412698412699,
-  "status": "WAITING_FOR_ENTRY_TIME",
+  "rv20": 0.1594665900713592,
+  "rv20_rank": 0.7857142857142857,
+  "status": "NOT_TRADING_DAY",
   "signal": "NO_TRADE",
   "target_expiry": "",
   "quote_retrieved_at_ist": "",
@@ -35,8 +35,8 @@
   "candidate_count": 0,
   "eligible_candidate_count": 0,
   "mc_terminal_quantiles": {},
-  "notes": "Entry processing starts at the fixed 09:30 IST entry time.",
-  "signal_id": "2026-12-11||AdaptiveV1",
+  "notes": "Decision date is not a NIFTY trading session; no option-chain request was made.",
+  "signal_id": "2026-12-12||AdaptiveV1",
   "closures": [],
   "paper_ledger_summary": {
     "closed": 0,
@@ -44,8 +44,5 @@
     "profit_factor": 0.0,
     "total": 0.0,
     "max_dd": 0.0
-  },
-  "last_refresh_timestamp_ist": "2026-12-11T09:09:33.819783+05:30",
-  "refresh_cutoff": "2026-12-11",
-  "refresh_closures": []
+  }
 }
