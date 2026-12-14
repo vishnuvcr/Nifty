@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-15T01:53:39.404890+05:30",
+  "generated_at_ist": "2026-12-15T01:54:26.651055+05:30",
   "nifty_batman": {
     "workflow": "Generate NIFTY Paper Trading Signals",
     "workflow_run_id": "49383584146",
@@ -18,21 +18,17 @@
     "note": "Signal producer audit record. Pages deployment is centralized."
   },
   "nifty_adaptive": {
-    "workflow": "Generate NIFTY Paper Trading Signals",
-    "workflow_run_id": "49383584146",
-    "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/49383584146",
-    "trigger": "workflow_dispatch",
-    "mode": "scheduled",
-    "decision_date": "",
-    "entry_time_ist": "09:30",
+    "workflow": "Adaptive Paper Signal Producer v1",
+    "workflow_run_id": "49384078976",
+    "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/49384078976",
+    "trigger": "schedule",
     "scheduled_time_ist": "09:30 IST",
-    "finished_at_ist": "2026-12-15T01:51:28+05:30",
+    "finished_at_ist": "2026-12-15T01:53:41+05:30",
     "status": "success",
     "scope": [
-      "NIFTY BATMAN",
       "NIFTY ADAPTIVE"
     ],
-    "note": "Signal producer audit record. Pages deployment is centralized."
+    "note": "Standalone Adaptive producer audit record. Pages deployment is centralized."
   },
   "sensex_batman": {
     "workflow": "SENSEX Paper Trading Signal Scanners",
