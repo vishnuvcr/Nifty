@@ -1,13 +1,13 @@
 {
   "workflow": "SENSEX Defined-Risk Prospective Validation",
-  "workflow_run_id": "50790629666",
-  "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/50790629666",
+  "workflow_run_id": "51039894194",
+  "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/51039894194",
   "trigger": "workflow_dispatch",
   "mode": "scheduled",
   "decision_date": "",
   "entry_time_ist": "09:30",
   "scheduled_time_ist": "09:30 IST",
-  "finished_at_ist": "2026-12-21T16:59:04+05:30",
+  "finished_at_ist": "2026-12-22T16:28:17+05:30",
   "status": "failure",
   "scope": ["SENSEX JADE LIZARD", "SENSEX PUT RATIO SPREAD"],
   "note": "Frozen prospective candidates. No retrospective ranking or retuning."
