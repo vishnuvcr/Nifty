@@ -1,13 +1,13 @@
 {
   "workflow": "NIFTY Defined-Risk Prospective Validation",
-  "workflow_run_id": "51039893806",
-  "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/51039893806",
+  "workflow_run_id": "51316959835",
+  "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/51316959835",
   "trigger": "workflow_dispatch",
   "mode": "scheduled",
   "decision_date": "",
   "entry_time_ist": "09:30",
   "scheduled_time_ist": "09:30 IST",
-  "finished_at_ist": "2026-12-22T16:28:14+05:30",
+  "finished_at_ist": "2026-12-23T16:37:52+05:30",
   "status": "failure",
   "scope": ["NIFTY JADE LIZARD", "NIFTY PUT RATIO SPREAD"],
   "note": "Frozen prospective candidates. No retrospective ranking or retuning."
