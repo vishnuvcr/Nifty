@@ -1,9 +1,9 @@
 {
   "producer": "Batman Signal Producer",
   "strategy": "Batman",
-  "run_timestamp_ist": "2026-12-22T16:28:22.806063+05:30",
+  "run_timestamp_ist": "2026-12-23T16:37:54.379574+05:30",
   "entry_timestamp_ist": "",
-  "decision_date": "2026-12-22",
+  "decision_date": "2026-12-23",
   "model_data_cutoff": "2026-12-21",
   "quote_retrieved_at_ist": "",
   "target_expiry": "",
@@ -17,5 +17,5 @@
   "source": "NSE option-chain endpoints; index history=Yahoo Finance fallback",
   "closures": [],
   "legs": [],
-  "notes": "NSE option-chain unavailable: NSE option-chain response contained no CE/PE rows for 22-Dec-2026."
+  "notes": "NSE option-chain unavailable: NSE option-chain response contained no CE/PE rows for 29-Dec-2026."
 }
