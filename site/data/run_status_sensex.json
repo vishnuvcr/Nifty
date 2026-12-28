@@ -1,13 +1,13 @@
 {
   "workflow": "SENSEX Paper Trading Signal Scanners",
-  "workflow_run_id": "51776253315",
-  "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/51776253315",
+  "workflow_run_id": "52297072998",
+  "workflow_url": "https://github.com/vishnuvcr/Nifty/actions/runs/52297072998",
   "trigger": "schedule",
   "mode": "decision_time_signal",
-  "decision_date": "2026-12-25",
+  "decision_date": "2026-12-28",
   "entry_time_ist": "09:30",
   "scheduled_time_ist": "09:30 IST",
-  "finished_at_ist": "2026-12-25T16:45:13+05:30",
+  "finished_at_ist": "2026-12-28T18:11:20+05:30",
   "status": "failure",
   "scope": ["SENSEX BATMAN", "SENSEX ADAPTIVE"],
   "note": "Underlying/model availability is allowed to produce a DATA_LIMITED_CANDIDATE. Missing option premiums/bid-ask never become an executable trade or LTP fallback."
