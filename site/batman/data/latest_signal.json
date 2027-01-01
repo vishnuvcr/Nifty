@@ -17,5 +17,8 @@
   "source": "NSE option-chain endpoints; index history=Yahoo Finance fallback",
   "closures": [],
   "legs": [],
-  "notes": "NSE option-chain unavailable: NSE option-chain response contained no CE/PE rows for 05-Jan-2027."
+  "notes": "NSE option-chain unavailable: NSE option-chain response contained no CE/PE rows for 05-Jan-2027.",
+  "last_refresh_timestamp_ist": "2027-01-01T17:38:18.241022+05:30",
+  "refresh_cutoff": "2027-01-01",
+  "refresh_closures": []
 }
